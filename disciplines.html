@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Martial Flow Academy | Disciplines</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#3b82f6",
+              secondary: "#10b981",
+              dark: "#0f172a",
+              darker: "#020617",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      @font-face {
+        font-family: "Vazir";
+        src: url(./fonts/vazir/Vazir-Medium.eot),
+          url(./fonts/vazir/Vazir-Medium.ttf),
+          url(./fonts/vazir/Vazir-Medium.woff),
+          url(./fonts/vazir/Vazir-Medium.woff2);
+      }
+
+      * {
+        font-family: "Vazir", Arial, Helvetica, sans-serif;
+      }
+
+      .discipline-card {
+        transition: all 0.3s ease;
+        perspective: 1000px;
+      }
+      .discipline-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+      }
+      .discipline-card:hover .discipline-img {
+        transform: scale(1.05);
+      }
+      .discipline-img {
+        transition: transform 0.5s ease;
+      }
+      .belt-system {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+      .belt {
+        width: 2rem;
+        height: 0.5rem;
+        border-radius: 0.25rem;
+      }
+    </style>
+  </head>
+  <body class="bg-dark text-slate-100 min-h-screen">
+    <!-- Navigation -->
+    <nav
+      class="bg-darker/80 backdrop-blur-md border-b border-slate-800 sticky top-0 z-50"
+    >
+      <div class="container mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <a href="#" class="text-2xl font-bold text-primary flex items-center">
+            <i data-feather="activity" class="mr-2"></i>
+            Martial Flow
+          </a>
+          <div class="hidden md:flex space-x-8">
+            <a href="index.html" class="text-primary font-medium ml-8">خانه</a>
+            <a href="about.html" class="hover:text-primary transition"
+              >درباره ما</a
+            >
+            <a href="services.html" class="hover:text-primary transition"
+              >خدمات</a
+            >
+            <a href="disciplines.html" class="hover:text-primary transition"
+              >رشته‌ها</a
+            >
+            <a href="contact.html" class="hover:text-primary transition"
+              >تماس با ما</a
+            >
+          </div>
+          <div class="md:hidden">
+            <button id="menu-toggle" class="text-slate-300 hover:text-primary">
+              <i data-feather="menu"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div
+      id="mobile-menu"
+      class="hidden bg-darker/95 backdrop-blur-md absolute w-full z-40 md:hidden"
+    >
+      <div class="container mx-auto px-6 py-4 flex flex-col space-y-4">
+        <a href="index.html" class="text-primary font-medium">خانه</a>
+        <a href="about.html" class="hover:text-primary transition">درباره ما</a>
+        <a href="services.html" class="hover:text-primary transition">خدمات</a>
+        <a href="disciplines.html" class="hover:text-primary transition"
+          >رشته‌ها</a
+        >
+        <a href="contact.html" class="hover:text-primary transition"
+          >تماس با ما</a
+        >
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="py-20 bg-gradient-to-b from-dark to-darker">
+      <div class="container mx-auto px-6 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6">
+          <span class="text-secondary">رشته‌ها</span>
+          <span class="text-primary">رزمی</span> ما
+        </h1>
+        <p class="text-lg text-slate-300 max-w-3xl mx-auto">
+          سبک‌های متنوع هنرهای رزمی که ما در آکادمی مارتیال فلو آموزش می‌دهیم را
+          کاوش کنید.
+        </p>
+      </div>
+    </section>
+
+    <!-- Disciplines Grid -->
+    <section class="py-20">
+      <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+          <!-- Karate -->
+          <div
+            class="discipline-card bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden"
+          >
+            <div class="h-60 overflow-hidden">
+              <img
+                src="http://static.photos/sport/640x360/1"
+                alt="Karate"
+                class="w-full h-full object-cover discipline-img"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex justify-between items-start mb-4">
+                <h3 class="text-xl font-bold">کاراته</h3>
+                <span
+                  class="bg-primary/20 text-primary text-xs font-bold px-3 py-1 rounded-full"
+                  >چشمگیر</span
+                >
+              </div>
+              <p class="text-slate-300 mb-6">
+                هنر رزمی سنتی ژاپنی که بر تکنیک‌های ضربه‌ای، فرم‌ها (کاتا) و
+                انضباط شخصی تأکید دارد.
+              </p>
+              <div class="mb-6">
+                <h4 class="font-bold text-sm mb-2">سیستم تسمه:</h4>
+                <div class="belt-system">
+                  <div class="belt bg-white"></div>
+                  <div class="belt bg-yellow-400"></div>
+                  <div class="belt bg-orange-400"></div>
+                  <div class="belt bg-green-500"></div>
+                  <div class="belt bg-blue-500"></div>
+                  <div class="belt bg-purple-600"></div>
+                  <div class="belt bg-red-600"></div>
+                  <div class="belt bg-black"></div>
+                </div>
+              </div>
+              <a
+                href="#"
+                class="text-primary font-medium inline-flex items-center hover:underline"
+              >
+                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                بیشتر بدانید
+              </a>
+            </div>
+          </div>
+
+          <!-- Brazilian Jiu-Jitsu -->
+          <div
+            class="discipline-card bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden"
+          >
+            <div class="h-60 overflow-hidden">
+              <img
+                src="http://static.photos/sport/640x360/2"
+                alt="Brazilian Jiu-Jitsu"
+                class="w-full h-full object-cover discipline-img"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex justify-between items-start mb-4">
+                <h3 class="text-xl font-bold">Brazilian Jiu-Jitsu</h3>
+                <span
+                  class="bg-secondary/20 text-secondary text-xs font-bold px-3 py-1 rounded-full"
+                  >گراپلینگ</span
+                >
+              </div>
+              <p class="text-slate-300 mb-6">
+                هنر رزمی زمینی با تمرکز بر فنون تسلیم، کنترل موقعیت و گلاویز
+                شدن.
+              </p>
+              <div class="mb-6">
+                <h4 class="font-bold text-sm mb-2">سیستم تسمه:</h4>
+                <div class="belt-system">
+                  <div class="belt bg-white"></div>
+                  <div class="belt bg-blue-500"></div>
+                  <div class="belt bg-purple-600"></div>
+                  <div
+                    class="belt bg-brown-600"
+                    style="background-color: #8b4513"
+                  ></div>
+                  <div class="belt bg-black"></div>
+                  <div class="belt bg-red-600"></div>
+                  <div
+                    class="belt bg-black w-3 h-3 rounded-full border border-white"
+                  ></div>
+                </div>
+              </div>
+              <a
+                href="#"
+                class="text-secondary font-medium inline-flex items-center hover:underline"
+              >
+                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                بیشتر بدانید
+              </a>
+            </div>
+          </div>
+
+          <!-- Muay Thai -->
+          <div
+            class="discipline-card bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden"
+          >
+            <div class="h-60 overflow-hidden">
+              <img
+                src="http://static.photos/sport/640x360/3"
+                alt="Muay Thai"
+                class="w-full h-full object-cover discipline-img"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex justify-between items-start mb-4">
+                <h3 class="text-xl font-bold">موی تای</h3>
+                <span
+                  class="bg-primary/20 text-primary text-xs font-bold px-3 py-1 rounded-full"
+                  >چشمگیر</span
+                >
+              </div>
+              <p class="text-slate-300 mb-6">
+                «هنر هشت عضو» از تایلند که در آن از مشت، آرنج، زانو و ساق پا در
+                مبارزه استفاده می‌شود.
+              </p>
+              <div class="mb-6">
+                <h4 class="font-bold text-sm mb-2">سیستم رتبه‌بندی:</h4>
+                <div class="flex items-center">
+                  <div class="flex flex-wrap gap-1">
+                    <i data-feather="award" class="w-4 h-4 text-yellow-400"></i>
+                    <i data-feather="award" class="w-4 h-4 text-yellow-400"></i>
+                    <i data-feather="award" class="w-4 h-4 text-yellow-400"></i>
+                    <i data-feather="award" class="w-4 h-4 text-yellow-400"></i>
+                    <i data-feather="award" class="w-4 h-4 text-yellow-400"></i>
+                    <i data-feather="award" class="w-4 h-4 text-yellow-400"></i>
+                    <i data-feather="award" class="w-4 h-4 text-yellow-400"></i>
+                    <i data-feather="award" class="w-4 h-4 text-yellow-400"></i>
+                    <i data-feather="award" class="w-4 h-4 text-yellow-400"></i>
+                    <i data-feather="award" class="w-4 h-4 text-yellow-400"></i>
+                  </div>
+                </div>
+              </div>
+              <a
+                href="#"
+                class="text-primary font-medium inline-flex items-center hover:underline"
+              >
+                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                بیشتر بدانید
+              </a>
+            </div>
+          </div>
+
+          <!-- Judo -->
+          <div
+            class="discipline-card bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden"
+          >
+            <div class="h-60 overflow-hidden">
+              <img
+                src="http://static.photos/sport/640x360/4"
+                alt="Judo"
+                class="w-full h-full object-cover discipline-img"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex justify-between items-start mb-4">
+                <h3 class="text-xl font-bold">جودو</h3>
+                <span
+                  class="bg-secondary/20 text-secondary text-xs font-bold px-3 py-1 rounded-full"
+                  >گراپلینگ</span
+                >
+              </div>
+              <p class="text-slate-300 mb-6">
+                هنرهای رزمی مدرن ژاپنی و ورزش‌های المپیکی بر پرتاب‌ها، پین‌ها و
+                سابمیشن‌ها تمرکز داشتند.
+              </p>
+              <div class="mb-6">
+                <h4 class="font-bold text-sm mb-2">سیستم تسمه:</h4>
+                <div class="belt-system">
+                  <div class="belt bg-white"></div>
+                  <div class="belt bg-yellow-400"></div>
+                  <div class="belt bg-orange-400"></div>
+                  <div class="belt bg-green-500"></div>
+                  <div class="belt bg-blue-500"></div>
+                  <div class="belt bg-purple-600"></div>
+                  <div class="belt bg-black"></div>
+                </div>
+              </div>
+              <a
+                href="#"
+                class="text-secondary font-medium inline-flex items-center hover:underline"
+              >
+                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                بیشتر بدانید
+              </a>
+            </div>
+          </div>
+
+          <!-- Taekwondo -->
+          <div
+            class="discipline-card bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden"
+          >
+            <div class="h-60 overflow-hidden">
+              <img
+                src="http://static.photos/sport/640x360/5"
+                alt="Taekwondo"
+                class="w-full h-full object-cover discipline-img"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex justify-between items-start mb-4">
+                <h3 class="text-xl font-bold">تکواندو</h3>
+                <span
+                  class="bg-primary/20 text-primary text-xs font-bold px-3 py-1 rounded-full"
+                  >چشمگیر</span
+                >
+              </div>
+              <p class="text-slate-300 mb-6">
+                هنر رزمی کره‌ای که به خاطر تأکیدش بر ضربات سریع و بلند و ضربات
+                پرشی/چرخشی شناخته می‌شود.
+              </p>
+              <div class="mb-6">
+                <h4 class="font-bold text-sm mb-2">سیستم تسمه:</h4>
+                <div class="belt-system">
+                  <div class="belt bg-white"></div>
+                  <div class="belt bg-yellow-400"></div>
+                  <div class="belt bg-green-500"></div>
+                  <div class="belt bg-blue-500"></div>
+                  <div class="belt bg-red-600"></div>
+                  <div class="belt bg-black"></div>
+                </div>
+              </div>
+              <a
+                href="#"
+                class="text-primary font-medium inline-flex items-center hover:underline"
+              >
+                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                بیشتر بدانید
+              </a>
+            </div>
+          </div>
+
+          <!-- Krav Maga -->
+          <div
+            class="discipline-card bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden"
+          >
+            <div class="h-60 overflow-hidden">
+              <img
+                src="http://static.photos/sport/640x360/6"
+                alt="Krav Maga"
+                class="w-full h-full object-cover discipline-img"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex justify-between items-start mb-4">
+                <h3 class="text-xl font-bold">کراو ماگا</h3>
+                <span
+                  class="bg-secondary/20 text-secondary text-xs font-bold px-3 py-1 rounded-full"
+                  >دفاع شخصی</span
+                >
+              </div>
+              <p class="text-slate-300 mb-6">
+                سیستم دفاع شخصی ارتش اسرائیل که ترکیبی از تکنیک‌های بوکس، کشتی و
+                مبارزات خیابانی است.
+              </p>
+              <div class="mb-6">
+                <h4 class="font-bold text-sm mb-2">سیستم سطح:</h4>
+                <div class="flex items-center">
+                  <div class="flex flex-wrap gap-1">
+                    <i
+                      data-feather="shield"
+                      class="w-4 h-4 text-yellow-400"
+                    ></i>
+                    <i
+                      data-feather="shield"
+                      class="w-4 h-4 text-yellow-400"
+                    ></i>
+                    <i
+                      data-feather="shield"
+                      class="w-4 h-4 text-yellow-400"
+                    ></i>
+                    <i
+                      data-feather="shield"
+                      class="w-4 h-4 text-yellow-400"
+                    ></i>
+                    <i
+                      data-feather="shield"
+                      class="w-4 h-4 text-yellow-400"
+                    ></i>
+                  </div>
+                </div>
+              </div>
+              <a
+                href="#"
+                class="text-secondary font-medium inline-flex items-center hover:underline"
+              >
+                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                بیشتر بدانید
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="py-20 bg-darker">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold mb-4">مقایسه رشته‌ها</h2>
+          <p class="text-slate-300 max-w-2xl mx-auto">
+            هنر رزمی‌ای را پیدا کنید که به بهترین وجه با اهداف و علایق شما
+            مطابقت داشته باشد.
+          </p>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table
+            class="w-full bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden"
+          >
+            <thead>
+              <tr class="bg-darker/80 border-b border-slate-700">
+                <th class="py-4 px-6 text-left">انضباط</th>
+                <th class="py-4 px-6 text-left">تمرکز</th>
+                <th class="py-4 px-6 text-left">شدت</th>
+                <th class="py-4 px-6 text-left">مبارزه</th>
+                <th class="py-4 px-6 text-left">بهترین برای</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr
+                class="border-b border-slate-700 hover:bg-slate-800/70 transition"
+              >
+                <td class="py-4 px-6">کاراته</td>
+                <td class="py-4 px-6">فرم‌های برجسته</td>
+                <td class="py-4 px-6">متوسط</td>
+                <td class="py-4 px-6">سبک/متوسط</td>
+                <td class="py-4 px-6">انضباط, دفاع شخصیe</td>
+              </tr>
+              <tr
+                class="border-b border-slate-700 hover:bg-slate-800/70 transition"
+              >
+                <td class="py-4 px-6">Brazilian Jiu-Jitsu</td>
+                <td class="py-4 px-6">گلاویز شدن، ارسال‌ها</td>
+                <td class="py-4 px-6">بالا</td>
+                <td class="py-4 px-6">کامل</td>
+                <td class="py-4 px-6">مبارزه زمینی، مسابقه</td>
+              </tr>
+              <tr
+                class="border-b border-slate-700 hover:bg-slate-800/70 transition"
+              >
+                <td class="py-4 px-6">Muay Thai</td>
+                <td class="py-4 px-6">ضربه زدن، کلینچ</td>
+                <td class="py-4 px-6">بسیار بالا</td>
+                <td class="py-4 px-6">کامل</td>
+                <td class="py-4 px-6">تناسب اندام، مهارت‌های ضربه زدن</td>
+              </tr>
+              <tr
+                class="border-b border-slate-700 hover:bg-slate-800/70 transition"
+              >
+                <td class="py-4 px-6">جودو</td>
+                <td class="py-4 px-6">پرتاب‌ها، زمین زدن‌ها</td>
+                <td class="py-4 px-6">بالا</td>
+                <td class="py-4 px-6">کامل</td>
+                <td class="py-4 px-6">ورزش المپیک، تیک‌داون</td>
+              </tr>
+              <tr
+                class="border-b border-slate-700 hover:bg-slate-800/70 transition"
+              >
+                <td class="py-4 px-6">تکواندو</td>
+                <td class="py-4 px-6">ضربات، فرم‌ها</td>
+                <td class="py-4 px-6">متوسط</td>
+                <td class="py-4 px-6">سبک/متوسط</td>
+                <td class="py-4 px-6">انعطاف‌پذیری، مهارت‌های ضربه زدن</td>
+              </tr>
+              <tr class="hover:bg-slate-800/70 transition">
+                <td class="py-4 px-6">Krav Maga</td>
+                <td class="py-4 px-6">دفاع شخصی، مبارزه</td>
+                <td class="py-4 px-6">بسیار بالا</td>
+                <td class="py-4 px-6">مبتنی بر سناریو</td>
+                <td class="py-4 px-6">دفاع شخصی عملی</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-20">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold mb-4">مزایای آموزش</h2>
+          <div class="w-24 h-1 bg-primary mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-8">
+            <div
+              class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6"
+            >
+              <i data-feather="shield" class="w-8 h-8 text-primary"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">آمادگی جسمانی</h3>
+            <p class="text-slate-300">
+              هنرهای رزمی یک تمرین کامل بدن را فراهم می‌کنند که قدرت، استقامت،
+              انعطاف‌پذیری و سلامت قلب و عروق را بهبود می‌بخشد.
+            </p>
+          </div>
+          <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-8">
+            <div
+              class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mb-6"
+            >
+              <i data-feather="brain" class="w-8 h-8 text-secondary"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">انضباط ذهنی</h3>
+            <p class="text-slate-300">
+              آموزش، تمرکز، صبر، پشتکار و توانایی حفظ آرامش در شرایط فشار را
+              توسعه می‌دهد.
+            </p>
+          </div>
+          <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-8">
+            <div
+              class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6"
+            >
+              <i data-feather="heart" class="w-8 h-8 text-primary"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">اعتماد به نفس</h3>
+            <p class="text-slate-300">
+              تسلط بر تکنیک‌ها و غلبه بر چالش‌ها، اعتماد به نفسی ایجاد می‌کند که
+              فراتر از دوجو (محل تمرین) است.
+            </p>
+          </div>
+          <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-8">
+            <div
+              class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mb-6"
+            >
+              <i data-feather="users" class="w-8 h-8 text-secondary"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">جامعه</h3>
+            <p class="text-slate-300">
+              به یک شبکه حمایتی از افراد همفکر که علاقه شما به هنرهای رزمی را
+              دارند، بپیوندید.
+            </p>
+          </div>
+          <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-8">
+            <div
+              class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6"
+            >
+              <i data-feather="alert-circle" class="w-8 h-8 text-primary"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">دفاع شخصی</h3>
+            <p class="text-slate-300">
+              مهارت‌های عملی را برای محافظت از خود و عزیزانتان در موقعیت‌های
+              خطرناک بیاموزید.
+            </p>
+          </div>
+          <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-8">
+            <div
+              class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mb-6"
+            >
+              <i data-feather="smile" class="w-8 h-8 text-secondary"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">تسکین استرس</h3>
+            <p class="text-slate-300">
+              فعالیت بدنی همراه با تمرکز ذهنی، راه بسیار خوبی برای رهایی از
+              استرس و اضطراب است.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darker py-12 border-t border-slate-800">
+      <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+          <div>
+            <h3 class="text-xl font-bold text-primary mb-4">جریان رزمی</h3>
+            <p class="text-slate-400">
+              تسلط بر هنر مبارزه از طریق نظم، تکنیک و جریان.
+            </p>
+            <div class="flex space-x-4 mt-6">
+              <a href="#" class="text-slate-400 hover:text-primary transition"
+                ><i data-feather="instagram"></i
+              ></a>
+              <a href="#" class="text-slate-400 hover:text-primary transition"
+                ><i data-feather="facebook"></i
+              ></a>
+              <a href="#" class="text-slate-400 hover:text-primary transition"
+                ><i data-feather="twitter"></i
+              ></a>
+              <a href="#" class="text-slate-400 hover:text-primary transition"
+                ><i data-feather="youtube"></i
+              ></a>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-lg mb-4">لینک های سریع</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="index.html"
+                  class="text-slate-400 hover:text-primary transition"
+                  >خانه</a
+                >
+              </li>
+              <li>
+                <a
+                  href="about.html"
+                  class="text-slate-400 hover:text-primary transition"
+                  >درباره ما</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  class="text-slate-400 hover:text-primary transition"
+                  >خدمات</a
+                >
+              </li>
+              <li>
+                <a
+                  href="disciplines.html"
+                  class="text-slate-400 hover:text-primary transition"
+                  >رشته‌ها</a
+                >
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-slate-400 hover:text-primary transition"
+                  >تماس با ما</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-lg mb-4">ساعات آموزشی</h4>
+            <ul class="text-slate-400 space-y-2">
+              <li class="flex justify-between">
+                <span>دوشنبه تا جمعه</span> <span>۶ صبح تا ۱۰ شب</span>
+              </li>
+              <li class="flex justify-between">
+                <span>شنبه</span> <span>۸ صبح تا ۸ شب</span>
+              </li>
+              <li class="flex justify-between">
+                <span>یکشنبه</span> <span>۹ صبح تا ۴ بعد از ظهر</span>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-lg mb-4">تماس با ما</h4>
+            <ul class="text-slate-400 space-y-2">
+              <li class="flex items-center">
+                <i data-feather="map-pin" class="mr-2 w-4 h-4"></i> 1خیابان دوجو
+                ۲۳، شهر رزمی
+              </li>
+              <li class="flex items-center">
+                <i data-feather="phone" class="mr-2 w-4 h-4"></i> 09112224444
+              </li>
+              <li class="flex items-center">
+                <i data-feather="mail" class="mr-2 w-4 h-4"></i>
+                info@martialflow.com
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="border-t border-slate-800 mt-12 pt-8 text-center text-slate-500"
+        >
+          <p>&copy; آکادمی مارشال فلو 2025. تمامی حقوق محفوظ است.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      document
+        .getElementById("menu-toggle")
+        .addEventListener("click", function () {
+          const menu = document.getElementById("mobile-menu");
+          menu.classList.toggle("hidden");
+        });
+
+      // Initialize feather icons
+      feather.replace();
+    </script>
+  </body>
+</html>

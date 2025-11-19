@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Martial Flow Academy | Our Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#3b82f6",
+              secondary: "#10b981",
+              dark: "#0f172a",
+              darker: "#020617",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      @font-face {
+        font-family: "Vazir";
+        src: url(./fonts/vazir/Vazir-Medium.eot),
+          url(./fonts/vazir/Vazir-Medium.ttf),
+          url(./fonts/vazir/Vazir-Medium.woff),
+          url(./fonts/vazir/Vazir-Medium.woff2);
+      }
+
+      * {
+        font-family: "Vazir", Arial, Helvetica, sans-serif;
+      }
+      .service-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+      }
+      .pricing-card {
+        transition: all 0.3s ease;
+      }
+      .pricing-card:hover {
+        transform: scale(1.03);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+      }
+      .popular-plan {
+        position: relative;
+        overflow: hidden;
+      }
+      .popular-plan:before {
+        content: "Most Popular";
+        position: absolute;
+        top: 0;
+        right: 0;
+        background: linear-gradient(to right, #3b82f6, #10b981);
+        color: white;
+        font-size: 0.75rem;
+        font-weight: bold;
+        padding: 0.25rem 1.5rem;
+        transform: translateY(-50%) rotate(45deg) translateX(30%);
+        transform-origin: bottom left;
+      }
+    </style>
+  </head>
+  <body class="bg-dark text-slate-100 min-h-screen">
+    <!-- Navigation -->
+    <nav
+      class="bg-darker/80 backdrop-blur-md border-b border-slate-800 sticky top-0 z-50"
+    >
+      <div class="container mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <a href="#" class="text-2xl font-bold text-primary flex items-center">
+            <i data-feather="activity" class="mr-2"></i>
+            Martial Flow
+          </a>
+          <div class="hidden md:flex space-x-8">
+            <a href="index.html" class="text-primary font-medium ml-8">خانه</a>
+            <a href="about.html" class="hover:text-primary transition"
+              >درباره ما</a
+            >
+            <a href="services.html" class="hover:text-primary transition"
+              >خدمات</a
+            >
+            <a href="disciplines.html" class="hover:text-primary transition"
+              >رشته‌ها</a
+            >
+            <a href="contact.html" class="hover:text-primary transition"
+              >تماس با ما</a
+            >
+          </div>
+          <div class="md:hidden">
+            <button id="menu-toggle" class="text-slate-300 hover:text-primary">
+              <i data-feather="menu"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div
+      id="mobile-menu"
+      class="hidden bg-darker/95 backdrop-blur-md absolute w-full z-40 md:hidden"
+    >
+      <div class="container mx-auto px-6 py-4 flex flex-col space-y-4">
+        <a href="index.html" class="text-primary font-medium">خانه</a>
+        <a href="about.html" class="hover:text-primary transition">درباره ما</a>
+        <a href="services.html" class="hover:text-primary transition">خدمات</a>
+        <a href="disciplines.html" class="hover:text-primary transition"
+          >رشته‌ها</a
+        >
+        <a href="contact.html" class="hover:text-primary transition"
+          >تماس با ما</a
+        >
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="py-20 bg-gradient-to-b from-dark to-darker">
+      <div class="container mx-auto px-6 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6">
+                      <span class="text-secondary">برنامه‌های</span>
+           <span class="text-primary">آموزش</span> ما
+        </h1>
+        <p class="text-lg text-slate-300 max-w-3xl mx-auto">
+          Discover our comprehensive martial arts services designed for all ages
+          and skill levels.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-20">
+      <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Kids Program -->
+          <div
+            class="service-card bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden transition duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-r from-primary/20 to-primary/10 flex items-center justify-center"
+            >
+              <i data-feather="users" class="w-16 h-16 text-primary"></i>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-4">رزمندگان جوان</h3>
+              <p class="text-slate-300 mb-6">
+برنامه تخصصی ما برای کودکان ۵ تا ۱۲ سال بر ایجاد اعتماد به نفس، نظم و انضباط و مهارت‌های اساسی تمرکز دارد.
+              </p>
+              <ul class="space-y-3 text-slate-300 mb-8">
+                <li class="flex items-center">
+                  <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                  آموزش متناسب با سن
+                </li>
+                <li class="flex items-center">
+                  <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                  تکنیک‌های ضد قلدری
+                </li>
+                <li class="flex items-center">
+                  <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                  توسعه تمرکز و انضباط
+                </li>
+                <li class="flex items-center">
+                  <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                  کلاس‌های شاد و جذاب
+                </li>
+              </ul>
+              <a
+                href="#"
+                class="text-primary font-medium inline-flex items-center hover:underline"
+              >
+                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                بیشتر بدانید
+              </a>
+            </div>
+          </div>
+
+          <!-- Adult Program -->
+          <div
+            class="service-card bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden transition duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-r from-secondary/20 to-secondary/10 flex items-center justify-center"
+            >
+              <i data-feather="user" class="w-16 h-16 text-secondary"></i>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-4">آموزش بزرگسالان</h3>
+              <p class="text-slate-300 mb-6">
+آموزش جامع هنرهای رزمی برای بزرگسالان با تمرکز بر تکنیک، تناسب اندام و دفاع شخصی کاربردی.
+              </p>
+              <ul class="space-y-3 text-slate-300 mb-8">
+                <li class="flex items-center">
+                  <i
+                    data-feather="check"
+                    class="w-4 h-4 text-secondary mr-2"
+                  ></i>
+                  همه سطوح مهارتی پذیرفته می‌شوند
+                </li>
+                <li class="flex items-center">
+                  <i
+                    data-feather="check"
+                    class="w-4 h-4 text-secondary mr-2"
+                  ></i>
+                  دفاع شخصی در دنیای واقعی
+                </li>
+                <li class="flex items-center">
+                  <i
+                    data-feather="check"
+                    class="w-4 h-4 text-secondary mr-2"
+                  ></i>
+                  تمرین کامل بدن
+                </li>
+                <li class="flex items-center">
+                  <i
+                    data-feather="check"
+                    class="w-4 h-4 text-secondary mr-2"
+                  ></i>
+                  تسکین استرس و تمرکز ذهنی
+                </li>
+              </ul>
+              <a
+                href="#"
+                class="text-secondary font-medium inline-flex items-center hover:underline"
+              >
+                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                بیشتر بدانید
+              </a>
+              </a>
+            </div>
+          </div>
+
+          <!-- Private Training -->
+          <div
+            class="service-card bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden transition duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-r from-primary/20 to-primary/10 flex items-center justify-center"
+            >
+              <i data-feather="star" class="w-16 h-16 text-primary"></i>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-4">جلسات خصوصی</h3>
+              <p class="text-slate-300 mb-6">
+آموزش انفرادی با اساتید مجرب ما متناسب با اهداف و نیازهای خاص شما.
+              </p>
+              <ul class="space-y-3 text-slate-300 mb-8">
+                <li class="flex items-center">
+                  <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                 برنامه درسی شخصی‌سازی‌شده
+                </li>
+                <li class="flex items-center">
+                  <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                  برنامه‌ریزی انعطاف‌پذیر
+                </li>
+                <li class="flex items-center">
+                  <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                  پیشرفت شتابان
+                </li>
+                <li class="flex items-center">
+                  <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                  آماده سازی مسابقه
+                </li>
+              </ul>
+              <a
+                href="#"
+                class="text-primary font-medium inline-flex items-center hover:underline"
+              >
+                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                بیشتر بدانید
+              </a>
+            </div>
+          </div>
+
+          <!-- Women's Self-Defense -->
+          <div
+            class="service-card bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden transition duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-r from-secondary/20 to-secondary/10 flex items-center justify-center"
+            >
+              <i data-feather="shield" class="w-16 h-16 text-secondary"></i>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-4">دفاع شخصی زنان</h3>
+              <p class="text-slate-300 mb-6">
+برنامه تخصصی آموزش تکنیک‌های عملی دفاع شخصی
+در محیطی حمایتی و مختص بانوان.
+              </p>
+              <ul class="space-y-3 text-slate-300 mb-8">
+                <li class="flex items-center">
+                  <i
+                    data-feather="check"
+                    class="w-4 h-4 text-secondary mr-2"
+                  ></i>
+                  تکنیک‌های عملی
+                </li>
+                <li class="flex items-center">
+                  <i
+                    data-feather="check"
+                    class="w-4 h-4 text-secondary mr-2"
+                  ></i>
+                  آگاهی موقعیتی
+                </li>
+                <li class="flex items-center">
+                  <i
+                    data-feather="check"
+                    class="w-4 h-4 text-secondary mr-2"
+                  ></i>
+                  اعتمادسازی
+                </li>
+                <li class="flex items-center">
+                  <i
+                    data-feather="check"
+                    class="w-4 h-4 text-secondary mr-2"
+                  ></i>
+                  جامعه حمایتی
+                </li>
+              </ul>
+              <a
+                href="#"
+                class="text-secondary font-medium inline-flex items-center hover:underline"
+              >
+                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                بیشتر بدانید
+              </a>
+            </div>
+          </div>
+
+          <!-- Competition Team -->
+          <div
+            class="service-card bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden transition duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-r from-primary/20 to-primary/10 flex items-center justify-center"
+            >
+              <i data-feather="award" class="w-16 h-16 text-primary"></i>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-4">تیم مسابقه</h3>
+              <p class="text-slate-300 mb-6">
+برنامه آموزشی نخبگان برای دانش‌آموزان علاقه‌مند به هنرهای رزمی رقابتی در سطوح منطقه‌ای و ملی.
+              </p>
+              <ul class="space-y-3 text-slate-300 mb-8">
+                <li class="flex items-center">
+                  <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                  تکنیک‌های پیشرفته
+                </li>
+                <li class="flex items-center">
+                  <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                  استراتژی مسابقات
+                </li>
+                <li class="flex items-center">
+                  <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                  تهویه مطبوع و تمرینات
+                </li>
+                <li class="flex items-center">
+                  <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                  رفاقت تیمی
+                </li>
+              </ul>
+              <a
+                href="#"
+                class="text-primary font-medium inline-flex items-center hover:underline"
+              >
+                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                بیشتر بدانید
+              </a>
+            </div>
+          </div>
+
+          <!-- Corporate Wellness -->
+          <div
+            class="service-card bg-slate-800/50 border border-slate-700 rounded-xl overflow-hidden transition duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-r from-secondary/20 to-secondary/10 flex items-center justify-center"
+            >
+              <i data-feather="briefcase" class="w-16 h-16 text-secondary"></i>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-4">برنامه‌های شرکتی</h3>
+              <p class="text-slate-300 mb-6">
+هنرهای رزمی سفارشی و برنامه‌های سلامتی که برای مشاغل و سازمان‌ها طراحی شده‌اند.
+              </p>
+              <ul class="space-y-3 text-slate-300 mb-8">
+                <li class="flex items-center">
+                  <i
+                    data-feather="check"
+                    class="w-4 h-4 text-secondary mr-2"
+                  ></i>
+                  تیم سازی
+                </li>
+                <li class="flex items-center">
+                  <i
+                    data-feather="check"
+                    class="w-4 h-4 text-secondary mr-2"
+                  ></i>
+                  مدیریت استرس
+                </li>
+                <li class="flex items-center">
+                  <i
+                    data-feather="check"
+                    class="w-4 h-4 text-secondary mr-2"
+                  ></i>
+                  توسعه رهبری
+                </li>
+                <li class="flex items-center">
+                  <i
+                    data-feather="check"
+                    class="w-4 h-4 text-secondary mr-2"
+                  ></i>
+                  سلامت محیط کار
+                </li>
+              </ul>
+              <a
+                href="#"
+                class="text-secondary font-medium inline-flex items-center hover:underline"
+              >
+                <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                بیشتر بدانید
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="py-20 bg-darker">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold mb-4">گزینه‌های عضویت</h2>
+          <p class="text-slate-300 max-w-2xl mx-auto">
+            طرح‌های قیمت‌گذاری انعطاف‌پذیر متناسب با نیازها و بودجه آموزشی شما.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <!-- Basic Plan -->
+          <div
+            class="pricing-card bg-slate-800/50 border border-slate-700 rounded-xl p-8"
+          >
+            <h3 class="text-xl font-bold mb-4">مبتدی</h3>
+            <div class="mb-6">
+              <span class="text-4xl font-bold">$79</span>
+              <span class="text-slate-400">/ماه</span>
+            </div>
+            <ul class="space-y-3 text-slate-300 mb-8">
+              <li class="flex items-center">
+                <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i> 2
+                کلاس‌ها در هفته
+              </li>
+              <li class="flex items-center">
+                <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i> 1
+                هنر رزمی
+              </li>
+              <li class="flex items-center">
+                <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                دسترسی آزاد به تشک
+              </li>
+              <li class="flex items-center">
+                <i data-feather="x" class="w-4 h-4 text-red-500 mr-2"></i> No
+                درس‌های خصوصی
+              </li>
+            </ul>
+            <a
+              href="#"
+              class="block text-center bg-slate-700 hover:bg-slate-600 text-white font-bold py-3 px-6 rounded-lg transition"
+            >
+              شروع کنید
+            </a>
+          </div>
+
+          <!-- Popular Plan -->
+          <div
+            class="pricing-card popular-plan bg-gradient-to-b from-slate-800 to-slate-900 border border-primary/50 rounded-xl p-8 relative"
+          >
+            <h3 class="text-xl font-bold mb-4">جنگجو</h3>
+            <div class="mb-6">
+              <span class="text-4xl font-bold">$129</span>
+              <span class="text-slate-400">/ماه</span>
+            </div>
+            <ul class="space-y-3 text-slate-300 mb-8">
+              <li class="flex items-center">
+                <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                کلاس‌های نامحدود
+              </li>
+              <li class="flex items-center">
+                <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i> 2
+                هنرهای رزمی
+              </li>
+              <li class="flex items-center">
+                <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                دسترسی آزاد به تشک
+              </li>
+              <li class="flex items-center">
+                <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i> 1
+                خصوصی/ماه
+              </li>
+            </ul>
+            <a
+              href="#"
+              class="block text-center bg-primary hover:bg-primary/90 text-white font-bold py-3 px-6 rounded-lg transition"
+            >
+              شروع کنید
+            </a>
+          </div>
+
+          <!-- Premium Plan -->
+          <div
+            class="pricing-card bg-slate-800/50 border border-slate-700 rounded-xl p-8"
+          >
+            <h3 class="text-xl font-bold mb-4">استاد</h3>
+            <div class="mb-6">
+              <span class="text-4xl font-bold">$199</span>
+              <span class="text-slate-400">/ماه</span>
+            </div>
+            <ul class="space-y-3 text-slate-300 mb-8">
+              <li class="flex items-center">
+                <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                کلاس‌های نامحدود
+              </li>
+              <li class="flex items-center">
+                <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                تمام هنرهای رزمی
+              </li>
+              <li class="flex items-center">
+                <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i>
+                دسترسی شبانه‌روزی به امکانات
+              </li>
+              <li class="flex items-center">
+                <i data-feather="check" class="w-4 h-4 text-primary mr-2"></i> 4
+                خصوصی/ماه
+              </li>
+            </ul>
+            <a
+              href="#"
+              class="block text-center bg-slate-700 hover:bg-slate-600 text-white font-bold py-3 px-6 rounded-lg transition"
+            >
+              شروع کنید
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20">
+      <div class="container mx-auto px-6 max-w-4xl">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold mb-4">سوالات متداول</h2>
+          <div class="w-24 h-1 bg-primary mx-auto"></div>
+        </div>
+
+        <div class="space-y-6">
+          <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-6">
+            <h3 class="text-xl font-bold mb-4">
+              آیا برای عضویت به تجربه قبلی نیاز دارم؟
+            </h3>
+            <p class="text-slate-300">
+مطلقاً نه! ما از دانشجویان در تمام سطوح مهارت، از مبتدی تا حرفه‌ای، استقبال می‌کنیم. مدرسان ما در تطبیق آموزش با سطح تجربه هر دانشجو مهارت دارند.
+            </p>
+          </div>
+          <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-6">
+            <h3 class="text-xl font-bold mb-4">
+              برای اولین کلاسم چی بپوشم؟
+            </h3>
+            <p class="text-slate-300">
+برای کلاس اول شما، لباس‌های ورزشی راحت عالی هستند.
+
+به محض اینکه تصمیم به ادامه تمرین گرفتید، ما به شما کمک خواهیم کرد تا لباس مناسب برای هنر رزمی انتخابی خود را تهیه کنید.
+            </p>
+          </div>
+          <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-6">
+            <h3 class="text-xl font-bold mb-4">
+              برای مشاهده پیشرفت، چند وقت یکبار باید تمرین کنم؟
+            </h3>
+            <p class="text-slate-300">
+ما برای پیشرفت مداوم، حداقل ۲ تا ۳ بار در هفته تمرین را توصیه می‌کنیم. با این حال، حتی یک جلسه در هفته نیز می‌تواند برای تازه‌کارها مفید باشد.
+            </p>
+          </div>
+          <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-6">
+            <h3 class="text-xl font-bold mb-4">
+              آیا محدودیت سنی برای آموزش وجود دارد؟
+            </h3>
+            <p class="text-slate-300">
+برنامه جنگجویان نوجوان ما از ۵ سالگی شروع می‌شود و ما دانش‌آموزانی داریم که تا ۷۰ سالگی هم می‌رسند! ما آموزش‌های متناسب با سن را برای همه ارائه می‌دهیم.
+            </p>
+          </div>
+          <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-6">
+            <h3 class="text-xl font-bold mb-4">
+              آیا می‌توانم قبل از ثبت نام، یک کلاس را امتحان کنم؟
+            </h3>
+            <p class="text-slate-300">
+  بله! ما یک کلاس آزمایشی رایگان برای همه دانشجویان جدید ارائه می‌دهیم تا بتوانید قبل از هرگونه تعهدی، سبک و امکانات آموزشی ما را تجربه کنید.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darker py-12 border-t border-slate-800">
+      <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+          <div>
+            <h3 class="text-xl font-bold text-primary mb-4">جریان رزمی</h3>
+            <p class="text-slate-400">
+              تسلط بر هنر مبارزه از طریق نظم، تکنیک و جریان.
+            </p>
+            <div class="flex space-x-4 mt-6">
+              <a href="#" class="text-slate-400 hover:text-primary transition"
+                ><i data-feather="instagram"></i
+              ></a>
+              <a href="#" class="text-slate-400 hover:text-primary transition"
+                ><i data-feather="facebook"></i
+              ></a>
+              <a href="#" class="text-slate-400 hover:text-primary transition"
+                ><i data-feather="twitter"></i
+              ></a>
+              <a href="#" class="text-slate-400 hover:text-primary transition"
+                ><i data-feather="youtube"></i
+              ></a>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-lg mb-4">لینک های سریع</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="index.html"
+                  class="text-slate-400 hover:text-primary transition"
+                  >خانه</a
+                >
+              </li>
+              <li>
+                <a
+                  href="about.html"
+                  class="text-slate-400 hover:text-primary transition"
+                  >درباره ما</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  class="text-slate-400 hover:text-primary transition"
+                  >خدمات</a
+                >
+              </li>
+              <li>
+                <a
+                  href="disciplines.html"
+                  class="text-slate-400 hover:text-primary transition"
+                  >رشته‌ها</a
+                >
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-slate-400 hover:text-primary transition"
+                  >تماس با ما</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-lg mb-4">ساعات آموزشی</h4>
+            <ul class="text-slate-400 space-y-2">
+              <li class="flex justify-between">
+                <span>دوشنبه تا جمعه</span> <span>۶ صبح تا ۱۰ شب</span>
+              </li>
+              <li class="flex justify-between">
+                <span>شنبه</span> <span>۸ صبح تا ۸ شب</span>
+              </li>
+              <li class="flex justify-between">
+                <span>یکشنبه</span> <span>۹ صبح تا ۴ بعد از ظهر</span>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-lg mb-4">تماس با ما</h4>
+            <ul class="text-slate-400 space-y-2">
+              <li class="flex items-center">
+                <i data-feather="map-pin" class="mr-2 w-4 h-4"></i> 1خیابان دوجو
+                ۲۳، شهر رزمی
+              </li>
+              <li class="flex items-center">
+                <i data-feather="phone" class="mr-2 w-4 h-4"></i> 09112224444
+              </li>
+              <li class="flex items-center">
+                <i data-feather="mail" class="mr-2 w-4 h-4"></i>
+                info@martialflow.com
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="border-t border-slate-800 mt-12 pt-8 text-center text-slate-500"
+        >
+          <p>&copy; آکادمی مارشال فلو 2025. تمامی حقوق محفوظ است.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      document
+        .getElementById("menu-toggle")
+        .addEventListener("click", function () {
+          const menu = document.getElementById("mobile-menu");
+          menu.classList.toggle("hidden");
+        });
+
+      // Initialize feather icons
+      feather.replace();
+    </script>
+  </body>
+</html>
